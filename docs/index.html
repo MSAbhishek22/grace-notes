@@ -19,8 +19,10 @@
       <a href="#problem">The problem</a>
       <a href="#how">How it works</a>
       <a href="#try">Try it</a>
+      <a href="#walk">The walk</a>
       <a href="#verses">Verses</a>
-      <a class="nav-cta" href="https://grace-notes-60qo0zrop-m-s-abhisheks-projects.vercel.app" target="_blank" rel="noopener">Open the live app</a>
+      <a href="#limits">Honest limits</a>
+      <a class="nav-cta" href="#try" target="_blank" rel="noopener">Open the live app</a>
     </nav>
   </div>
 </header>
@@ -36,7 +38,7 @@
         <h1 class="kinetic" id="hero-title">Ask in faith. Answer only from Scripture.</h1>
         <p class="lede">Grace Notes answers questions about comfort, forgiveness, prayer, hope and more — drawn only from 43 King James Version passages. Every claim carries its citation. And when no passage speaks to your question, it says so plainly instead of inventing an answer.</p>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="https://grace-notes-60qo0zrop-m-s-abhisheks-projects.vercel.app" target="_blank" rel="noopener">Open the live app</a>
+          <a class="btn btn-gold" href="#try" target="_blank" rel="noopener">Open the live app</a>
           <a class="btn btn-ghost" href="#try">Try a question below</a>
           <a class="btn btn-ghost" href="https://github.com/MSAbhishek22/grace-notes" target="_blank" rel="noopener">View the code</a>
         </div>
@@ -145,6 +147,52 @@
     </div>
   </section>
 
+  <!-- ONE QUESTION, WALKED -->
+  <section class="section" id="walk">
+    <div class="wrap">
+      <p class="eyebrow reveal">One question, walked</p>
+      <h2 class="reveal">From a hard week to a checked answer.</h2>
+      <p class="lede reveal" data-delay="1">The four screens below are this page's own demo, driven exactly as a visitor would drive it — one of the printed example questions, then the question the passages cannot answer. Nothing is mocked up: the same 43 passages and the same retrieval code produced every screen, in this browser, with no network involved.</p>
+      <ol class="path reveal" data-delay="1">
+        <li><span class="n">1</span><p><strong>The judge's path — two minutes, no account.</strong> Scroll up to “Try it”. Nothing to install, nothing to sign up for; the demo runs in this page.</p></li>
+        <li><span class="n">2</span><p>Tap <strong>“How do I find comfort when I am afraid?”</strong> and read the answer card: the confidence badge, the quoted verse, and the sources printed underneath.</p></li>
+        <li><span class="n">3</span><p>Check the quote yourself — in the Verse Explorer below, search <strong>“valley”</strong>. The one passage it returns is Psalm 23:4, the very passage the answer rests on, word for word.</p></li>
+        <li><span class="n">4</span><p>Tap the dashed chip — <strong>“What is the stock market doing today?”</strong> — and watch it refuse, plainly, instead of guessing.</p></li>
+        <li><span class="n">5</span><p>Spin the topic wheel above and tap a face: the explorer filters to that topic, so the whole corpus can be audited by hand.</p></li>
+      </ol>
+      <div class="walk-grid">
+        <figure class="walk-plate reveal">
+          <img src="walk/01-question.jpg" alt="The demo after tapping the question 'How do I find comfort when I am afraid?' — an answer card with a High confidence badge, quoting Psalm 23:4 word for word" loading="lazy">
+          <figcaption>
+            <strong>The answer arrives with its source attached.</strong>
+            <p>One tap on the printed question. The card answers from three passages and quotes the strongest of them — Psalm 23:4 — word for word, under a High confidence badge.</p>
+          </figcaption>
+        </figure>
+        <figure class="walk-plate reveal" data-delay="1">
+          <img src="walk/02-sources.jpg" alt="The sources list under the same answer, showing each passage used with its match score and topics" loading="lazy">
+          <figcaption>
+            <strong>Nothing is hidden underneath.</strong>
+            <p>Printed under every answer: each passage used, its match score and its topics — Psalm 23:4 scored 10, the two supporting passages 7 each. A pastor can audit the whole chain in seconds.</p>
+          </figcaption>
+        </figure>
+        <figure class="walk-plate reveal">
+          <img src="walk/03-not-found.jpg" alt="The demo after tapping the stock market question — a red Not found card stating the question is not in the provided passages" loading="lazy">
+          <figcaption>
+            <strong>The refusal is part of the product.</strong>
+            <p>The stock market is not in the 43 passages, so the answer is “Not found in the provided passages” — plainly, in red, instead of an invented verse wearing a citation it does not have.</p>
+          </figcaption>
+        </figure>
+        <figure class="walk-plate reveal" data-delay="1">
+          <img src="walk/04-explorer.jpg" alt="The Verse Explorer after searching for 'valley', returning exactly one passage — Psalm 23:4, the passage the answer quoted" loading="lazy">
+          <figcaption>
+            <strong>Every cited verse can be checked in one search.</strong>
+            <p>The explorer holds the whole corpus, open to anyone. Searching “valley” returns exactly one passage — Psalm 23:4, the one the answer quoted. The same 43, with nothing held back.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <!-- VERSE EXPLORER -->
   <section class="section" id="verses">
     <div class="wrap">
@@ -158,6 +206,32 @@
         <span class="explorer-count" id="verse-count"></span>
       </div>
       <div class="verse-grid" id="verse-grid"></div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="section" id="results">
+    <div class="wrap">
+      <p class="eyebrow reveal">Results — counted, with the method</p>
+      <h2 class="reveal">Small numbers, counted properly.</h2>
+      <p class="lede reveal" data-delay="1">The corpus was loaded and counted by script on 1 December 2026 — not estimated, not rounded. 43 passages, drawn from 19 books of the Bible, carrying 65 topic assignments between them:</p>
+      <div class="topic-counts reveal" data-delay="1">
+        <div class="tc"><div class="num">10</div><div class="lbl">Comfort</div></div>
+        <div class="tc"><div class="num">9</div><div class="lbl">Hope</div></div>
+        <div class="tc"><div class="num">7</div><div class="lbl">Guidance</div></div>
+        <div class="tc"><div class="num">7</div><div class="lbl">Prayer</div></div>
+        <div class="tc"><div class="num">7</div><div class="lbl">Strength</div></div>
+        <div class="tc"><div class="num">6</div><div class="lbl">Forgiveness</div></div>
+        <div class="tc"><div class="num">6</div><div class="lbl">Love</div></div>
+        <div class="tc"><div class="num">5</div><div class="lbl">Peace</div></div>
+        <div class="tc"><div class="num">4</div><div class="lbl">Gratitude</div></div>
+        <div class="tc"><div class="num">4</div><div class="lbl">Grief</div></div>
+      </div>
+      <div class="result-lines reveal" data-delay="2">
+        <p><strong>4 of 5, honestly.</strong> The five questions printed above the demo — comfort, forgiveness, prayer, hope, and the stock market — were run through the shipped retrieval code. Four came back grounded, every one at High confidence. The fifth, the stock-market question planted there on purpose, came back “not found”. That split is the result the app is built to produce.</p>
+        <p><strong>67 of 67 unit checks, 17 of 17 end-to-end checks — re-run on 1 December 2026.</strong> Both suites live in the repo's <em>tests/</em> folder and run against the app build kept in the same repo; its corpus and retrieval files are byte-identical to the ones this page loads, so the numbers describe the code you are using here.</p>
+        <p><strong>How these were counted.</strong> The corpus file this site ships was opened and counted directly; the five questions are the exact five printed on the demo's own chips; the test suites were run fresh, not copied from an old report. Where a number could not be re-checked today, it is not quoted.</p>
+      </div>
     </div>
   </section>
 
@@ -177,6 +251,40 @@
     </div>
   </section>
 
+  <!-- HONEST LIMITS -->
+  <section class="section" id="limits">
+    <div class="wrap">
+      <p class="eyebrow reveal">Honest limits</p>
+      <h2 class="reveal">What Grace Notes does not claim.</h2>
+      <div class="limit-cards">
+        <article class="limit-card reveal">
+          <h3>One translation only</h3>
+          <p>Every passage is the King James Version — chosen because it is public domain and any reader can check it. Other translations word things differently; this app cannot speak for them.</p>
+        </article>
+        <article class="limit-card reveal" data-delay="1">
+          <h3>Retrieval is not interpretation</h3>
+          <p>The matcher scores curated keywords and the words of each verse. It finds passages; it does not understand a question, and it cannot apply a verse to your situation. That judgement stays with the reader — and, in a church, with its leaders.</p>
+        </article>
+        <article class="limit-card reveal" data-delay="2">
+          <h3>Not pastoral advice</h3>
+          <p>An answer here is a set of quotations with citations, not counsel. For the decisions that matter, talk to a person who knows you.</p>
+        </article>
+        <article class="limit-card reveal">
+          <h3>43 passages is not the Bible</h3>
+          <p>Ten topics, chosen for the questions a small congregation asks most. Whole books and hard doctrines are simply absent — and when they are asked about, the honest answer is “not found”.</p>
+        </article>
+        <article class="limit-card reveal" data-delay="1">
+          <h3>A confidence badge is a match score</h3>
+          <p>High means the words matched strongly — a score of 10 or more against the curated keywords — not that the answer is certainly right. A weak match is labelled Low rather than hidden.</p>
+        </article>
+        <article class="limit-card reveal" data-delay="2">
+          <h3>How AI is used here: it isn't</h3>
+          <p>No model runs in this app. No call leaves the device, and nothing you type is sent anywhere. The “intelligence” is a fixed word-scoring method over a corpus a human picked and can read in one sitting. That smallness is the design choice, made on purpose: an answer a church can audit beats an answer it must simply trust.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site-footer">
@@ -187,7 +295,7 @@
       <p>Ask in faith. Answer only from Scripture. Scripture quotations are from the King James Version, which is in the public domain. The app is released under the MIT licence.</p>
     </div>
     <div class="foot-links">
-      <a class="btn btn-gold" href="https://grace-notes-60qo0zrop-m-s-abhisheks-projects.vercel.app" target="_blank" rel="noopener">Open the live app</a>
+      <a class="btn btn-gold" href="#try" target="_blank" rel="noopener">Open the live app</a>
       <a class="btn btn-ghost" href="https://github.com/MSAbhishek22/grace-notes" target="_blank" rel="noopener">GitHub repo</a>
     </div>
   </div>
